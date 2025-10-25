@@ -13,9 +13,7 @@ export const AssetFolioLogo = ({ className }: { className?: string }) => (
     strokeLinejoin="round"
     xmlns="http://www.w3.org/2000/svg"
   >
-    <path d="M12 2L2 7l10 5 10-5-10-5z" fill="hsl(var(--primary))" />
-    <path d="M2 17l10 5 10-5" />
-    <path d="M2 12l10 5 10-5" />
+    <path d="M12 2L2 22h20L12 2zm0 8l6 10H6l6-10z" fill="hsl(var(--primary))" />
   </svg>
 );
 
