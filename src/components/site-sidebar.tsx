@@ -14,7 +14,7 @@ import {
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import { AssetFolioLogo } from './icons';
 import { cn } from '@/lib/utils';
-import { Badge } from './ui/badge';
+import { Button } from './ui/button';
 
 export const navItems = [
   { href: '/', label: 'Dashboard', icon: LayoutDashboard },
@@ -37,13 +37,13 @@ export function SiteSidebar() {
           </Link>
           <TooltipProvider>
             <Tooltip>
-                <TooltipTrigger asChild>
-                    <Button variant="outline" size="icon" className="ml-auto h-8 w-8">
-                        <Bell className="h-4 w-4" />
-                        <span className="sr-only">Toggle notifications</span>
-                    </Button>
-                </TooltipTrigger>
-                <TooltipContent>Notifications</TooltipContent>
+              <TooltipTrigger asChild>
+                <Button variant="outline" size="icon" className="ml-auto h-8 w-8">
+                  <Bell className="h-4 w-4" />
+                  <span className="sr-only">Toggle notifications</span>
+                </Button>
+              </TooltipTrigger>
+              <TooltipContent>Notifications</TooltipContent>
             </Tooltip>
           </TooltipProvider>
         </div>
