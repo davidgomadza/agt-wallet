@@ -1,6 +1,10 @@
 'use client';
 import React, { useState, useEffect } from 'react';
-import Plot from 'react-plotly.js';
+import dynamic from 'next/dynamic';
+
+// ✅ Dynamically import Plot so it only runs in the browser
+const Plot = dynamic(() => import('react-plotly.js'), { ssr: false });
+
 
 const datasets = {
     '8D-au': [28, 84, 38, 72, 63, 48, 26, 96, 72, 31, 2, 118, 31, 6, 37, 39, 42, 48, 66, 71, 32, 36, 39, 80, 82, 88, 93],
