@@ -31,9 +31,16 @@ export const navItems = [
 ];
 
 const externalLinks = [
-    { href: 'https://bitcoinayt.world', label: 'bitcoinayt.world' },
-    { href: 'https://twofuture.world', label: 'twofuture.world' },
-    { href: 'https://agt.life', label: 'agt.life' },
+    { href: 'https://ag-tagt.vercel.app/', label: 'ag-tagt.vercel.app' },
+    { href: 'https://agt-platform.vercel.app/', label: 'agt-platform.vercel.app' },
+    { href: 'https://studio-beta-rose-46.vercel.app/', label: 'studio-beta-rose-46.vercel.app' },
+    { href: 'https://agt-forever.vercel.app/', label: 'agt-forever.vercel.app' },
+    { href: 'https://agt-collateral-immortality.vercel.app/', label: 'agt-collateral-immortality' },
+    { href: 'https://agt-35plus.vercel.app/', label: 'agt-35plus.vercel.app' },
+    { href: 'https://agt-forever-ec19.vercel.app/', label: 'agt-forever-ec19.vercel.app' },
+    { href: 'https://agt-forever-app.vercel.app/', label: 'agt-forever-app.vercel.app' },
+    { href: '#', label: 'Placeholder 9' },
+    { href: '#', label: 'Placeholder 10' },
 ]
 
 const contactDetails = [
