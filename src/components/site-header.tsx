@@ -36,7 +36,7 @@ export function SiteHeader() {
               className="group flex h-16 shrink-0 items-center justify-center gap-2 border-b text-lg font-semibold text-primary md:text-base"
             >
               <AssetFolioLogo className="h-6 w-6 transition-all group-hover:scale-110" />
-              <span className="font-headline sr-only">AssetFolio</span>
+              <span className="font-headline sr-only">AGT Wallet</span>
             </Link>
             {navItems.map(({ href, label, icon: Icon }) => (
               <Link

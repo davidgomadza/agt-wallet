@@ -42,7 +42,7 @@ export function SiteSidebar() {
         <div className="flex h-14 items-center border-b px-4 lg:h-[60px] lg:px-6">
           <Link href="/" className="flex items-center gap-2 font-semibold">
             <AssetFolioLogo className="h-6 w-6 text-primary" />
-            <span className="font-headline text-lg">AssetFolio</span>
+            <span className="font-headline text-lg">AGT Wallet</span>
           </Link>
           <TooltipProvider>
             <Tooltip>
@@ -75,6 +75,13 @@ export function SiteSidebar() {
             ))}
           </nav>
           <Separator className="my-4" />
+           <div className="px-4 lg:px-6 mb-2">
+             <p className="text-xs text-muted-foreground">
+               Developed by Gtps.Finance
+               <br />
+               Part of Tomorrow's World Order
+             </p>
+           </div>
           <nav className="grid items-start px-2 text-sm font-medium lg:px-4">
              <p className="px-3 py-2 text-xs font-semibold text-muted-foreground">External Links</p>
             {externalLinks.map(({ href, label }) => (

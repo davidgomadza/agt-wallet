@@ -6,8 +6,9 @@ import { SiteSidebar } from '@/components/site-sidebar';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'AssetFolio',
-  description: 'Track your crypto assets with ease.',
+  title: 'AGT Wallet',
+  description:
+    "The Advanced Genetic Synthesis Technology Wallet (AGT) developed by Gtps.Finance, part of Tomorrow's World Order.",
 };
 
 export default function RootLayout({
