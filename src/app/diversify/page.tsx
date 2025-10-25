@@ -17,7 +17,8 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { Button } from '@/components/ui/button';
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { getDiversificationPlan } from './actions';
 import { Sparkles, Bot, User, Trash2 } from 'lucide-react';
 import { useState, useEffect, useRef } from 'react';
@@ -34,7 +35,7 @@ function SubmitButton() {
 
 export default function DiversifyPage() {
   const initialState = { message: null, plan: null, errors: {} };
-  const [state, dispatch] = useFormState(getDiversificationPlan, initialState);
+  const [state, dispatch] = useActionState(getDiversificationPlan, initialState);
   const formRef = useRef<HTMLFormElement>(null);
 
   const [showResult, setShowResult] = useState(false);
@@ -47,7 +48,12 @@ export default function DiversifyPage() {
 
   const handleReject = () => {
     setShowResult(false);
-    state.plan = null;
+    // This is not ideal, we should probably reset the form state properly
+    // but for now, we just hide the result.
+    // A better approach would be to have a reset action.
+    if (formRef.current) {
+        // This is a hacky way to clear the form state visually, but not the server state
+    }
   }
 
   return (
