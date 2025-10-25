@@ -56,8 +56,8 @@ export function SiteHeader() {
           </nav>
         </SheetContent>
       </Sheet>
-      <div className="relative ml-auto flex-1 md:grow-0">
-        {/* Search can be added here later */}
+      <div className="flex-1">
+        <h1 className="text-4xl font-bold text-center font-headline">AGT</h1>
       </div>
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
