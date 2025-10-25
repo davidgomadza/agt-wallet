@@ -3,7 +3,6 @@
 import {
   Card,
   CardContent,
-  CardDescription,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
@@ -14,9 +13,10 @@ import {
   ChartTooltip,
   ChartTooltipContent,
 } from '@/components/ui/chart';
-import { Area, AreaChart, CartesianGrid, XAxis } from 'recharts';
+import { Area, AreaChart } from 'recharts';
 import type { ChartConfig } from '@/components/ui/chart';
 import { cn } from '@/lib/utils';
+import { NewsBulletin } from '@/components/news-bulletin';
 
 export default function Dashboard() {
   return (
@@ -24,6 +24,9 @@ export default function Dashboard() {
       <div className="flex items-center">
         <h1 className="text-lg font-semibold md:text-2xl font-headline">Dashboard</h1>
       </div>
+
+      <NewsBulletin />
+
       <div className="grid gap-4 md:grid-cols-2 md:gap-8 lg:grid-cols-4">
         {assets.map((asset) => {
           const chartConfig = {
