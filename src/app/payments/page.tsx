@@ -12,7 +12,7 @@ const externalLinks = [
     { href: 'https://agt-35plus.vercel.app/', label: 'agt-35plus.vercel.app' },
     { href: 'https://agt-forever-ec19.vercel.app/', label: 'agt-forever-ec19.vercel.app' },
     { href: 'https://agt-forever-app.vercel.app/', label: 'agt-forever-app.vercel.app' },
-    { href: '#', label: 'Placeholder 9' },
+    { href: 'https://84-woad.vercel.app/', label: '84-woad.vercel.app' },
     { href: '#', label: 'Placeholder 10' },
     { href: '#', label: 'Placeholder 11' },
     { href: '#', label: 'Placeholder 12' },
