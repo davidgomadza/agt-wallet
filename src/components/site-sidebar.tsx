@@ -11,6 +11,8 @@ import {
   CreditCard,
   Bell,
   Globe,
+  Mail,
+  Phone,
 } from 'lucide-react';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import { AssetFolioLogo } from './icons';
@@ -34,6 +36,15 @@ const externalLinks = [
     { href: 'https://agt.life', label: 'agt.life' },
 ]
 
+const contactDetails = [
+    { href: 'mailto:btcyt@bitcoinayt.world', label: 'btcyt@bitcoinayt.world', icon: Mail },
+    { href: 'mailto:liveforever@buythecurefordeath.world', label: 'liveforever@buythecurefordeath.world', icon: Mail },
+    { href: 'mailto:agt@agt.world', label: 'agt@agt.world', icon: Mail },
+    { href: 'mailto:davidgomadza@hotmail.com', label: 'davidgomadza@hotmail.com', icon: Mail },
+    { href: 'tel:00447719210295', label: '00447719210295', icon: Phone },
+]
+
+
 export function SiteSidebar() {
   const pathname = usePathname();
   return (
@@ -41,7 +52,7 @@ export function SiteSidebar() {
       <div className="flex h-full max-h-screen flex-col gap-2">
         <div className="flex h-14 items-center border-b px-4 lg:h-[60px] lg:px-6">
           <Link href="/" className="flex items-center gap-2 font-semibold">
-            <AssetFolioLogo className="h-6 w-6 text-primary" />
+            <AssetFolioLogo className="h-8 w-8 text-primary" />
             <span className="font-headline text-lg">AGT Wallet</span>
           </Link>
           <TooltipProvider>
@@ -99,6 +110,24 @@ export function SiteSidebar() {
               </a>
             ))}
           </nav>
+          <Separator className="my-4" />
+            <nav className="grid items-start px-2 text-sm font-medium lg:px-4">
+                <p className="px-3 py-2 text-xs font-semibold text-muted-foreground">Contact</p>
+                {contactDetails.map(({ href, label, icon: Icon }) => (
+                    <a
+                    key={href}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={cn(
+                        'flex items-center gap-3 rounded-lg px-3 py-2 transition-all text-muted-foreground hover:text-primary'
+                    )}
+                    >
+                    <Icon className="h-4 w-4" />
+                    {label}
+                    </a>
+                ))}
+            </nav>
         </div>
       </div>
     </div>
