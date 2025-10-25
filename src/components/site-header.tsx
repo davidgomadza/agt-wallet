@@ -62,10 +62,7 @@ export function SiteHeader() {
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
           <Button variant="outline" size="icon" className="overflow-hidden rounded-full">
-            <Avatar>
-              <AvatarImage src="https://picsum.photos/seed/user-avatar/40/40" alt="User Avatar" />
-              <AvatarFallback>U</AvatarFallback>
-            </Avatar>
+             <AssetFolioLogo className="h-6 w-6" />
           </Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent align="end">
