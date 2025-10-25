@@ -14,6 +14,16 @@ const externalLinks = [
     { href: 'https://agt-forever-app.vercel.app/', label: 'agt-forever-app.vercel.app' },
     { href: '#', label: 'Placeholder 9' },
     { href: '#', label: 'Placeholder 10' },
+    { href: '#', label: 'Placeholder 11' },
+    { href: '#', label: 'Placeholder 12' },
+    { href: '#', label: 'Placeholder 13' },
+    { href: '#', label: 'Placeholder 14' },
+    { href: '#', label: 'Placeholder 15' },
+    { href: '#', label: 'Placeholder 16' },
+    { href: '#', label: 'Placeholder 17' },
+    { href: '#', label: 'Placeholder 18' },
+    { href: '#', label: 'Placeholder 19' },
+    { href: '#', label: 'Placeholder 20' },
 ]
 
 export default function PaymentsPage() {
@@ -53,7 +63,7 @@ export default function PaymentsPage() {
             </CardDescription>
         </CardHeader>
         <CardContent className="grid gap-4">
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {externalLinks.map(({ href, label }) => (
                 <a key={label} href={href} target="_blank" rel="noopener noreferrer">
                     <Button variant="outline" className="w-full justify-start">
