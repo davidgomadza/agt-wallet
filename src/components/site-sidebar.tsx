@@ -104,7 +104,7 @@ export function SiteSidebar() {
              <p className="px-3 py-2 text-xs font-semibold text-muted-foreground">External Links</p>
             {externalLinks.map(({ href, label }) => (
                 <a
-                key={href}
+                key={label}
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
