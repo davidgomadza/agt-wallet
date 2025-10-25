@@ -1,4 +1,4 @@
-import { Coins, Bitcoin, DollarSign, Gem, Shield, Building, Link2, Factory } from 'lucide-react';
+import { Coins, Bitcoin, DollarSign, Gem, Shield, Building, Link2, Factory, Globe } from 'lucide-react';
 
 export const AssetFolioLogo = ({ className }: { className?: string }) => (
   <svg
@@ -24,6 +24,7 @@ export const AssetIcon = ({ asset, className }: { asset: string; className?: str
   switch (asset) {
     case 'GTPS':
       return <Coins {...props} />;
+    case 'BTC':
     case 'BTCGT':
       return <Bitcoin {...props} />;
     case 'BTCYT':
@@ -42,3 +43,5 @@ export const AssetIcon = ({ asset, className }: { asset: string; className?: str
       return <Coins {...props} />;
   }
 };
+
+export const WebsiteIcon = Globe;

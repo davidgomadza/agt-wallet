@@ -10,20 +10,29 @@ import {
   Sparkles,
   CreditCard,
   Bell,
+  Globe,
 } from 'lucide-react';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import { AssetFolioLogo } from './icons';
 import { cn } from '@/lib/utils';
 import { Button } from './ui/button';
+import { Separator } from './ui/separator';
 
 export const navItems = [
   { href: '/', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/markets', label: 'Markets', icon: BarChart3 },
+  { href: '/markets/bitcoinayt', label: 'BITCOINAYT', icon: BarChart3 },
   { href: '/transactions', label: 'Transactions', icon: ArrowLeftRight },
   { href: '/rich-list', label: 'Rich List', icon: Crown },
   { href: '/diversify', label: 'Diversify', icon: Sparkles },
   { href: '/payments', label: 'Payments', icon: CreditCard },
 ];
+
+const externalLinks = [
+    { href: 'https://bitcoinayt.world', label: 'bitcoinayt.world' },
+    { href: 'https://twofuture.world', label: 'twofuture.world' },
+    { href: 'https://agt.life', label: 'agt.life' },
+]
 
 export function SiteSidebar() {
   const pathname = usePathname();
@@ -47,7 +56,7 @@ export function SiteSidebar() {
             </Tooltip>
           </TooltipProvider>
         </div>
-        <div className="flex-1">
+        <div className="flex-1 overflow-auto py-2">
           <nav className="grid items-start px-2 text-sm font-medium lg:px-4">
             {navItems.map(({ href, label, icon: Icon }) => (
               <Link
@@ -63,6 +72,24 @@ export function SiteSidebar() {
                 <Icon className="h-4 w-4" />
                 {label}
               </Link>
+            ))}
+          </nav>
+          <Separator className="my-4" />
+          <nav className="grid items-start px-2 text-sm font-medium lg:px-4">
+             <p className="px-3 py-2 text-xs font-semibold text-muted-foreground">External Links</p>
+            {externalLinks.map(({ href, label }) => (
+                <a
+                key={href}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={cn(
+                  'flex items-center gap-3 rounded-lg px-3 py-2 transition-all text-muted-foreground hover:text-primary'
+                )}
+              >
+                <Globe className="h-4 w-4" />
+                {label}
+              </a>
             ))}
           </nav>
         </div>

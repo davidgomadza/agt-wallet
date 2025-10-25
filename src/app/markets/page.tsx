@@ -1,3 +1,4 @@
+'use client';
 import {
   Card,
   CardContent,
@@ -38,7 +39,7 @@ export default function MarketsPage() {
         <h1 className="text-lg font-semibold md:text-2xl font-headline">Markets</h1>
       </div>
       <Tabs defaultValue={assets[0].id}>
-        <TabsList className="grid w-full grid-cols-3 md:grid-cols-5 lg:grid-cols-9 mb-4">
+        <TabsList className="grid w-full grid-cols-3 md:grid-cols-5 lg:grid-cols-10 mb-4">
             {assets.map(asset => (
                 <TabsTrigger key={asset.id} value={asset.id}>{asset.name}</TabsTrigger>
             ))}
